@@ -1,0 +1,2 @@
+model,task,n_permutations,obs_auc_mean,perm_auc_mean,perm_auc_std,perm_auc_p95,perm_auc_max,p_perm_auc,obs_bal_acc_mean,perm_bal_mean,perm_bal_std,perm_bal_p95,perm_bal_max,p_perm_bal_acc,svd_max_auc_diff,svd_max_bal_diff
+A_Tangent_LR_Schaefer100,PD_vs_HC,200,61.034255599473,50.96945617091897,10.589224548238311,68.26220433598563,76.99519829527303,0.16417910447761194,58.66732542819499,50.897866548176935,7.780645917767018,63.46910549219077,73.6476077919652,0.15422885572139303,0.0,0.0
