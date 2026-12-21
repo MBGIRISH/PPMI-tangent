@@ -1,0 +1,24 @@
+# PPMI data must never be committed (data use agreement)
+data/
+cohort/
+*.csv
+*.nii
+*.nii.gz
+*.dcm
+*.npy
+*.npz
+*.pt
+*.pkl
+*.json.gz
+*.tar.gz
+work/
+fmriprep/
+bids/
+# allow small summary results
+!results/*.md
+!results/summary_*.csv
+# clutter
+__pycache__/
+.DS_Store
+.ipynb_checkpoints/
+.venv/
